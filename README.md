@@ -1,10 +1,10 @@
-# 🛍️ ShopSight AI
+#  ShopSight AI
 
 An intelligent product monitoring and market analytics platform that collects product data from e-commerce websites, tracks price changes, analyzes discounts and ratings, and generates business insights through an interactive dashboard.
 
 ---
 
-## 🚀 Features
+##  Features
 
 * Multi-source product scraping
 * Product price tracking
@@ -18,7 +18,7 @@ An intelligent product monitoring and market analytics platform that collects pr
 
 ---
 
-## 🏗️ Project Structure
+##  Project Structure
 
 ```text
 ShopSight-AI/
@@ -43,7 +43,7 @@ ShopSight-AI/
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 * Python
 * FastAPI
@@ -59,7 +59,7 @@ ShopSight-AI/
 
 ---
 
-## ⚙️ Installation
+##  Installation
 
 ### 1. Clone Repository
 
@@ -96,7 +96,7 @@ pip install -r requirements.txt
 
 ---
 
-## ▶️ Running the Project
+##  Running the Project
 
 ### Step 1: Start Backend Server
 
@@ -134,7 +134,7 @@ http://localhost:8501
 
 ---
 
-## 🧪 Running Tests
+##  Running Tests
 
 Run all tests:
 
@@ -152,7 +152,7 @@ pytest tests/test_analytics.py
 
 ---
 
-## 📊 Dashboard Modules
+##  Dashboard Modules
 
 * Home Dashboard
 * Product Intelligence
@@ -162,7 +162,7 @@ pytest tests/test_analytics.py
 
 ---
 
-## 📄 Export Formats
+##  Export Formats
 
 * CSV Reports
 * Excel Reports
@@ -170,7 +170,7 @@ pytest tests/test_analytics.py
 
 ---
 
-## 👨‍💻 Developed For
+##  Developed For
 
 **SkillCraft Technology Internship**
 
